@@ -55,6 +55,7 @@ If you want to get the Player/CommandSender which executed the command, simply m
 Please note if a player does not input an argument, each parameter will be filled with `null`. Because of this, for now I do not recommend you use primitives in your parameters as it may break a few things.  
 Another thing to note is that if you want the `Player` argument first that is **not** the sender, you will always need to add a `Player` or `CommandSender` argument beforehand.  
 The reason this is needed is because we cannot tell if you want a custom argument or the sender here!  
+And finally, another feature you should be aware of is that if you have a String parameter as your final parameter and the sender inputs multiple arguments for it, they will be joined and given as one String.  
 ### Step 2: Register your command.  
 Now all the 'hard' stuff is out the way, we can now register our class. You can do this through `CommandHandler#registerCommand(Class<?>)`. This method returns true if the registration of all the commands in the class was successful.  
   

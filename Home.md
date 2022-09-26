@@ -3,33 +3,33 @@
 Welcome to the Byeol wiki! You can keep scrolling, or select from the sidebar to find where you want to be.  
 
 ## Getting Started  
-Implementing Byeol is very easy. We utilise the free resource `jitpack` (you may have heard of it before).  
+Implementing Byeol is very easy. You just need to import it from our repository.  
 **MAVEN EXAMPLE**  
 ```xml
 	<repositories>
 		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
+		    <id>Ankoki-releases/id>
+		    <url>https://hat.lordoftherin.gs/releases</url>
 		</repository>
 	</repositories>
 
 	<dependency>
-	    <groupId>com.github.Ankoki</groupId>
-	    <artifactId>Byeol</artifactId>
-	    <version>Tag</version>
+		<groupId>com.ankoki</groupId>
+		<artifactId>Byeol</artifactId>
+		<version>TAG</version>
 	</dependency>
 ```  
 **GRADLE EXAMPLE**  
 ```gradle
 	repositories {
-		maven { url 'https://jitpack.io' }
+		maven { url 'https://hat.lordoftherin.gs/releases' }
 	}
 
 	dependencies {
-	        implementation 'com.github.Ankoki:Byeol:Tag'
+	        implementation 'com.ankoki:Byeol:Tag'
 	}
 ```  
-Make sure to replace `Tag` with the version you would like, more information about builds and such can be found [here](https://jitpack.io/#Ankoki/Byeol).  
+Make sure to replace `Tag` with the version you would like, more information about builds and such can be found [here](https://hat.lordoftherin.gs/releases/com/ankoki/Byeol).  
   
 One final step you will need to take is initiating Byeol. This is super simple, simply add `Byeol.get().setup(this);` into your `JavaPlugin#onEnable()`! You are all set to use all Byeol features.  
   
